@@ -23,7 +23,7 @@ int main(void)
         }
     }
 
-    if (!found) {
+    if (!found) {   
         printf("NG\n");
     }
 
